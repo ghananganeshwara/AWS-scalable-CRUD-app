@@ -1,0 +1,12 @@
+node_modules
+.git
+.env
+*.md
+data/
+*.db
+npm-debug.log*
+.dockerignore
+docker-compose.yml
+deploy.sh
+.ebextensions
+.gitignore
